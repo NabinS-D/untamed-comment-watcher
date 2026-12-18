@@ -329,13 +329,36 @@ STYLE & ENERGY:
 def _openers_block(recent_openers: list[str] | None) -> str:
     if not recent_openers:
         return ""
-    sample = ", ".join(f'"{o}"' for o in recent_openers[-OPENER_MEMORY:])
-    return f"\nVARIETY RULE — Do NOT start with any of these recently used openings: {sample}\n"
+    recent_slice = recent_openers[-OPENER_MEMORY:]
+    sample = ", ".join(f'"{o}"' for o in recent_slice)
+    first_words = []
+    for o in recent_slice[-3:]:
+        w = o.split()[0] if o.split() else ""
+        if w and w not in first_words:
+            first_words.append(w)
+    fw_note = (
+        f" Also do NOT start your first word with: {', '.join(repr(w) for w in first_words)}."
+        if first_words
+        else ""
+    )
+    return f"\nVARIETY RULE — Do NOT start with any of these recently used openings: {sample}.{fw_note}\n"
 
 
 def _extract_opener(text: str) -> str:
     words = re.findall(r"[A-Za-z0-9'’]+", text)
     return " ".join(words[:3]) if words else text[:20]
+
+
+def _format_comment_cta(text: str, cta: str) -> str:
+    """Place the follow CTA cleanly on its own line with no stray '/' or '|' separator."""
+    cleaned = re.sub(r"\s*[/|]\s*(?=" + re.escape(cta[:16]) + r")", "\n", text)
+    if cta in cleaned:
+        idx = cleaned.find(cta)
+        body = cleaned[:idx].rstrip(" /|-—\n")
+        tail = cleaned[idx:].strip()
+        if body:
+            return f"{body}\n{tail}"
+    return cleaned
 
 
 def write_comment(caption: str, post_kind: str, cta: str, recent_openers: list[str] | None = None) -> str:
@@ -347,13 +370,14 @@ TASK: Write ONE standalone first-comment on this new {PAGE_NAME} {post_kind}.
   animal-behavior twist tied directly to the main post below.
 - Make people want to laugh, reply, or share their own animal story! Include 1–2 natural emojis.
 - 1–2 short, complete sentences total, plain text.
-- End naturally with this follow line: "{cta}"
+- Put this follow line on a new line at the end (NEVER put "/" or "|" before it):
+{cta}
 
 MAIN POST CONTEXT ({post_kind}):
 \"\"\"{caption}\"\"\"
 
 Reply with ONLY the comment text."""
-    return gemini(prompt, require_emoji=True)
+    return _format_comment_cta(gemini(prompt, require_emoji=True), cta)
 
 
 def write_reply(
@@ -682,6 +706,7 @@ def main() -> int:
             errors += 1
             return False
         if DRY_RUN:
+            record_opener(state, text)
             actions.append(f"REPLY (turn {next_count}/2) to {target_name} on {target_id}:\n    {text}")
         else:
             try:
@@ -788,6 +813,7 @@ def main() -> int:
                     errors += 1
                 else:
                     if DRY_RUN:
+                        record_opener(state, text)
                         actions.append(f"FIRST COMMENT on {post_kind} {iid}:\n    {text}")
                     else:
                         try:
