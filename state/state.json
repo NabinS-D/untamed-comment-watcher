@@ -20,20 +20,26 @@
     "1465237933346017_122104384131582416": "122104384131582416_2032401544093241",
     "1465237933346017_122104223319582416": "122104223319582416_2886832435044021"
   },
-  "replied_comment_ids": {},
-  "thread_reply_counts": {},
+  "replied_comment_ids": {
+    "122104223319582416_1680757430198540": "122104223319582416_1790495963077671"
+  },
+  "thread_reply_counts": {
+    "122104223319582416_1680757430198540": 1
+  },
   "_seeded_v2": true,
-  "thread_last_reply": {},
+  "thread_last_reply": {
+    "122104223319582416_1680757430198540": "2026-12-19T07:00:10.517857+00:00"
+  },
   "user_daily_replies": {},
   "recent_openers": [
-    "Decorator crab went",
     "Peer pressure at",
     "That goofy little",
     "Bro really checked",
     "Absolute zero shame",
     "Snow leopard tails",
     "That head tilt",
-    "Everyone makes fun"
+    "Everyone makes fun",
+    "Right People always"
   ],
-  "last_dashboard_update": "2026-12-18T19:02:24.623719+00:00"
+  "last_dashboard_update": "2026-12-19T07:00:24.724064+00:00"
 }

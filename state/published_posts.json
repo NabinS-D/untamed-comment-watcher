@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:02:24.623719+00:00",
+  "updated_at": "2026-12-19T07:00:24.724064+00:00",
   "window_days": 30,
   "posts": [
     {
@@ -10,7 +10,7 @@
       "caption": "He's literally an interior designer 💙🐦 Look at him step back to check if it's straight—rate his setup out of 10!\n\n#Wildlife #Bowerbird #Bird",
       "scanned": true,
       "page_first_comment": true,
-      "top_level_comments": 0,
+      "top_level_comments": 1,
       "user_comments": []
     },
     {
@@ -21,8 +21,14 @@
       "caption": "Wait… since when can SLOTHS swim like Olympic athletes?! 🦥🏊‍♂️ Did you know they move 3x faster in water?\n\n#Wildlife #Sloth #NatureFacts #An",
       "scanned": true,
       "page_first_comment": true,
-      "top_level_comments": 0,
-      "user_comments": []
+      "top_level_comments": 2,
+      "user_comments": [
+        {
+          "name": "(hidden)",
+          "message": "Even tho this is fake, it is nice to watch",
+          "created_time": "2026-12-19T01:48:02+0000"
+        }
+      ]
     },
     {
       "id": "1465237933346017_122103276507582416",
