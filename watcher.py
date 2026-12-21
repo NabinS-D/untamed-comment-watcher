@@ -365,10 +365,9 @@ def write_comment(caption: str, post_kind: str, cta: str, recent_openers: list[s
     caption = (caption or "")[:1500] or "(no caption — keep it fun and broadly about clever/funny animals)"
     prompt = f"""{VOICE_RULES}
 {_openers_block(recent_openers)}
-TASK: Write ONE standalone first-comment on this new {PAGE_NAME} {post_kind}.
-- Jump straight into a funny reaction, playful animal inner monologue, or cool
-  animal-behavior twist tied directly to the main post below.
-- Make people want to laugh, reply, or share their own animal story! Include 1–2 natural emojis.
+TASK: Write ONE standalone first-comment on this new {PAGE_NAME} {post_kind} engineered to spark actual human replies.
+- Sentence 1: Jump straight into a funny reaction, playful animal inner monologue, or surprising behavior detail tied directly to the post below (1–2 natural emojis).
+- Sentence 2: End with ONE punchy, low-friction opinion or A-vs-B debate question that takes 2 seconds to answer (e.g., "Team A or Team B?", "Rate this 1–10?", "Instinct or pure genius?", "Would you run or stay?"). NEVER ask passive yes/no trivia like "Did you know...?" or "Have you ever seen...?".
 - 1–2 short, complete sentences total, plain text.
 - Put this follow line on a new line at the end (NEVER put "/" or "|" before it):
 {cta}
