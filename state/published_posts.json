@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-23T21:30:44.189832+00:00",
+  "updated_at": "2026-12-24T07:56:00.099764+00:00",
   "window_days": 30,
   "posts": [
+    {
+      "id": "1465237933346017_122108687883582416",
+      "kind": "post",
+      "created_time": "2026-12-24T07:00:07+0000",
+      "permalink": "https://www.facebook.com/122105171025582416/posts/122108687883582416",
+      "caption": "Why is it ALWAYS the left sneaker? What’s the weirdest thing a wild animal stole from you? 🦊👟\n\nFollow Untamed Habits for daily wild moments!",
+      "scanned": true,
+      "page_first_comment": true,
+      "top_level_comments": 0,
+      "user_comments": []
+    },
     {
       "id": "1465237933346017_122108518941582416",
       "kind": "reel",
@@ -10,7 +21,7 @@
       "caption": "This Pomeranian got the teddy bear cut of his dreams 🧸✂️ Which look wins: before or after?\n\n#DogsOfFacebook #Pomeranian #DogGrooming #CuteDo",
       "scanned": true,
       "page_first_comment": true,
-      "top_level_comments": 0,
+      "top_level_comments": 1,
       "user_comments": []
     },
     {
