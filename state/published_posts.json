@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-26T17:17:09.835345+00:00",
+  "updated_at": "2026-12-26T20:56:53.786722+00:00",
   "window_days": 30,
   "posts": [
+    {
+      "id": "1465237933346017_122109603327582416",
+      "kind": "reel",
+      "created_time": "2026-12-26T19:00:10+0000",
+      "permalink": "https://www.facebook.com/reel/1691194332736040/",
+      "caption": "Sea otters have a built-in armpit pocket just to carry their favorite rock for YEARS 🪨🐚 Cute or weirdly relatable—what's one random thing yo",
+      "scanned": true,
+      "page_first_comment": true,
+      "top_level_comments": 0,
+      "user_comments": []
+    },
     {
       "id": "1465237933346017_122109560121582416",
       "kind": "reel",
@@ -10,7 +21,7 @@
       "caption": "He's NOT dancing for fun—he's faking a rainstorm to trick worms out of the dirt 💃🪱 Smartest bird hack ever or just pure seagull chaos?\n\nFoll",
       "scanned": true,
       "page_first_comment": true,
-      "top_level_comments": 0,
+      "top_level_comments": 1,
       "user_comments": []
     },
     {
