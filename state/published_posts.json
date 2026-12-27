@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-27T18:13:47.632190+00:00",
+  "updated_at": "2026-12-27T22:19:46.624532+00:00",
   "window_days": 30,
   "posts": [
+    {
+      "id": "1465237933346017_122109936609582416",
+      "kind": "reel",
+      "created_time": "2026-12-27T19:00:07+0000",
+      "permalink": "https://www.facebook.com/reel/1694086158849824/",
+      "caption": "Blue-obsessed bird Part 2: he literally steals bottle caps just to flex on a date 🐦🔵 Be honest—is his setup better than your room? Rate it 1",
+      "scanned": true,
+      "page_first_comment": true,
+      "top_level_comments": 0,
+      "user_comments": []
+    },
     {
       "id": "1465237933346017_122109885627582416",
       "kind": "reel",
@@ -10,7 +21,7 @@
       "caption": "Caught unlocking a latched cooler like he owns the campsite 🦝🧊 Be honest—are you chasing him off or letting him keep a snack for the effort?",
       "scanned": true,
       "page_first_comment": true,
-      "top_level_comments": 0,
+      "top_level_comments": 1,
       "user_comments": []
     },
     {
