@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-26T20:56:53.786722+00:00",
+  "updated_at": "2026-12-27T18:13:47.632190+00:00",
   "window_days": 30,
   "posts": [
+    {
+      "id": "1465237933346017_122109885627582416",
+      "kind": "reel",
+      "created_time": "2026-12-27T16:00:09+0000",
+      "permalink": "https://www.facebook.com/reel/1642978513818060/",
+      "caption": "Caught unlocking a latched cooler like he owns the campsite 🦝🧊 Be honest—are you chasing him off or letting him keep a snack for the effort?",
+      "scanned": true,
+      "page_first_comment": true,
+      "top_level_comments": 0,
+      "user_comments": []
+    },
     {
       "id": "1465237933346017_122109603327582416",
       "kind": "reel",
@@ -10,7 +21,7 @@
       "caption": "Sea otters have a built-in armpit pocket just to carry their favorite rock for YEARS 🪨🐚 Cute or weirdly relatable—what's one random thing yo",
       "scanned": true,
       "page_first_comment": true,
-      "top_level_comments": 0,
+      "top_level_comments": 1,
       "user_comments": []
     },
     {
