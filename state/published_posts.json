@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-30T18:33:45.856977+00:00",
+  "updated_at": "2026-12-30T23:58:53.517981+00:00",
   "window_days": 30,
   "posts": [
+    {
+      "id": "1465237933346017_122111021181582416",
+      "kind": "reel",
+      "created_time": "2026-12-30T19:00:50+0000",
+      "permalink": "https://www.facebook.com/reel/1065055639978959/",
+      "caption": "No lock on Earth can hold a honey badger for more than 10 seconds 🦡🔓\n\nHonestly, how many locks would it take to stop this guy?\n\n#UntamedHabi",
+      "scanned": true,
+      "page_first_comment": true,
+      "top_level_comments": 1,
+      "user_comments": [
+        {
+          "name": "(hidden)",
+          "message": "Using an AI for the animation is not good. Try viewing the work first and correcting mistakes before offering it to the public.",
+          "created_time": "2026-12-30T23:12:37+0000"
+        }
+      ]
+    },
     {
       "id": "1465237933346017_122110981665582416",
       "kind": "reel",
@@ -10,7 +27,7 @@
       "caption": "Bro forgot gravity exists and just sprinted straight across the river 🦎💦\n\nWait till you see how fast his back feet slap the water—10/10 esca",
       "scanned": true,
       "page_first_comment": true,
-      "top_level_comments": 0,
+      "top_level_comments": 1,
       "user_comments": []
     },
     {
